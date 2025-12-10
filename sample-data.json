@@ -1,0 +1,47 @@
+{
+  "documentType": "Sales Report",
+  "summary": "Monthly sales performance showing steady growth across all key metrics",
+  "metrics": [
+    {
+      "label": "Total Revenue",
+      "value": "$847,562",
+      "type": "currency"
+    },
+    {
+      "label": "Active Users",
+      "value": "24,831",
+      "type": "number"
+    },
+    {
+      "label": "Conversion Rate",
+      "value": "3.8%",
+      "type": "percentage"
+    },
+    {
+      "label": "Average Order Value",
+      "value": "$127",
+      "type": "currency"
+    }
+  ],
+  "timeSeries": [
+    {"date": "January", "value": 65000},
+    {"date": "February", "value": 72000},
+    {"date": "March", "value": 68000},
+    {"date": "April", "value": 81000},
+    {"date": "May", "value": 89000},
+    {"date": "June", "value": 95000}
+  ],
+  "categories": [
+    {"name": "Electronics", "value": 245000},
+    {"name": "Clothing", "value": 189000},
+    {"name": "Home & Garden", "value": 156000},
+    {"name": "Sports", "value": 123000},
+    {"name": "Books", "value": 89000}
+  ],
+  "keyFindings": [
+    "Revenue increased by 46% from January to June",
+    "User base grew steadily with 34% growth overall",
+    "Conversion rate peaked in May at 4.1%",
+    "Churn rate remained stable around 2.2%"
+  ]
+}

@@ -1,0 +1,141 @@
+🚀 Server running on http://127.0.0.1:8080
+📁 Environment: development
+🔧 Initializing Gemini model...
+✅ Gemini model initialized successfully (gemini-1.5-flash)
+🎯 Using Gemini AI for dashboard prompt enhancement...
+❌ Gemini AI Enhancement Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+🤖 Using Gemini AI refinement...
+❌ Gemini AI Refine Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+⚠️ Falling back to local refinement
+💻 Using local refinement (no Gemini API key)...
+Processing file: dashboard_kpi_2024 1.xlsx (8982 bytes)
+Using JavaScript-based processing (no AI required)
+XLSX Processing: 12 rows, 7 columns
+Headers: [
+  'Year',
+  'Month',
+  'Revenue',
+  'Target',
+  'ActiveUsers',
+  'ChurnRate(%)',
+  'ConversionRate(%)'
+]
+First data row: [
+  '2024',  'Jan',
+  '55000', '52250',
+  '18000', '2.85',
+  '2.6'
+]
+Analyzing 7 columns from 12 rows
+Column "Year": 12 values, 1 unique (8.3%)
+  → Date column
+Column "Month": 12 values, 12 unique (100.0%)
+  → Date column
+Column "Revenue": 12 values, 12 unique (100.0%)
+  → Numeric column (12 values, min: 55000, max: 110000)
+Column "Target": 12 values, 12 unique (100.0%)
+  → Numeric column (12 values, min: 52250, max: 104500)
+Column "ActiveUsers": 12 values, 12 unique (100.0%)
+  → Numeric column (12 values, min: 18000, max: 26800)
+Column "ChurnRate(%)": 12 values, 12 unique (100.0%)
+  → Numeric column (12 values, min: 2.85, max: 3.18)
+Column "ConversionRate(%)": 12 values, 12 unique (100.0%)
+  → Numeric column (12 values, min: 2.6, max: 3.04)
+Analysis complete: 5 numeric, 2 date, 0 category, 0 text
+Generating KPIs from 5 numeric columns
+  KPI "Revenue": $990,000 (12 values, avg: 82500.00)
+  KPI "Target": 940,500 (12 values, avg: 78375.00)
+  KPI "ActiveUsers": 268,800 (12 values, avg: 22400.00)
+  KPI "ChurnRate(%)": 3.0% (12 values, avg: 3.02)
+  KPI "ConversionRate(%)": 2.8% (12 values, avg: 2.82)
+Generated 5 KPI cards
+Creating time series: Revenue over Year
+  Created time series with 12 points
+Created data table with 12 rows (of 12 total)
+🎯 Using Gemini AI for dashboard prompt enhancement...
+❌ Gemini AI Enhancement Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+🤖 Using Gemini AI refinement...
+❌ Gemini AI Refine Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+⚠️ Falling back to local refinement
+💻 Using local refinement (no Gemini API key)...
+🎯 Using Gemini AI for dashboard prompt enhancement...
+❌ Gemini AI Enhancement Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+🤖 Using Gemini AI refinement...
+❌ Gemini AI Refine Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+⚠️ Falling back to local refinement
+💻 Using local refinement (no Gemini API key)...
+🎯 Using Gemini AI for dashboard prompt enhancement...
+❌ Gemini AI Enhancement Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+🤖 Using Gemini AI refinement...
+❌ Gemini AI Refine Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+⚠️ Falling back to local refinement
+💻 Using local refinement (no Gemini API key)...
+🎯 Using Gemini AI for dashboard prompt enhancement...
+❌ Gemini AI Enhancement Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+🤖 Using Gemini AI refinement...
+❌ Gemini AI Refine Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+⚠️ Falling back to local refinement
+💻 Using local refinement (no Gemini API key)...
+🎯 Using Gemini AI for dashboard prompt enhancement...
+❌ Gemini AI Enhancement Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+🤖 Using Gemini AI refinement...
+❌ Gemini AI Refine Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+⚠️ Falling back to local refinement
+💻 Using local refinement (no Gemini API key)...
+
+======================================================================
+🎯 DYNAMIC DASHBOARD GENERATION
+======================================================================
+📄 File: dashboard_kpi_2024 1.xlsx
+💬 Prompt: "Show january febraurayw"
+======================================================================
+
+📊 STEP 1: Extracting data from file...
+✅ Extracted 12 rows, 7 columns
+
+📅 STEP 2: Parsing prompt for date range...
+
+🔍 Parsing prompt for date range: Show january febraurayw
+ℹ️ No specific date range detected - will use full dataset
+ℹ️ No range detected - will use full dataset
+
+🔍 STEP 3: Filtering data by range...
+ℹ️ No range specified - returning full dataset
+📊 Data after filtering:
+  • Original rows: 12
+  • Filtered rows: 12
+  • Removed: 0
+  • Reduction: 0.0%
+
+📊 STEP 4: Generating dashboard from FILTERED data...
+⚠️ IMPORTANT: Dashboard will be generated from 12 rows, NOT 12
+Analyzing 7 columns from 12 rows
+Column "Year": 12 values, 1 unique (8.3%)
+  → Date column
+Column "Month": 12 values, 12 unique (100.0%)
+  → Date column
+Column "Revenue": 12 values, 12 unique (100.0%)
+  → Numeric column (12 values, min: 55000, max: 110000)
+Column "Target": 12 values, 12 unique (100.0%)
+  → Numeric column (12 values, min: 52250, max: 104500)
+Column "ActiveUsers": 12 values, 12 unique (100.0%)
+  → Numeric column (12 values, min: 18000, max: 26800)
+Column "ChurnRate(%)": 12 values, 12 unique (100.0%)
+  → Numeric column (12 values, min: 2.85, max: 3.18)
+Column "ConversionRate(%)": 12 values, 12 unique (100.0%)
+  → Numeric column (12 values, min: 2.6, max: 3.04)
+Analysis complete: 5 numeric, 2 date, 0 category, 0 text
+Generating KPIs from 5 numeric columns
+  KPI "Revenue": $990,000 (12 values, avg: 82500.00)
+  KPI "Target": 940,500 (12 values, avg: 78375.00)
+  KPI "ActiveUsers": 268,800 (12 values, avg: 22400.00)
+  KPI "ChurnRate(%)": 3.0% (12 values, avg: 3.02)
+  KPI "ConversionRate(%)": 2.8% (12 values, avg: 2.82)
+Generated 5 KPI cards
+Creating time series: Revenue over Year
+  Created time series with 12 points
+Created data table with 12 rows (of 12 total)
+
+✅ Dashboard generation complete!
+======================================================================
+
